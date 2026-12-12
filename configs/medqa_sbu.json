@@ -1,0 +1,35 @@
+{
+  "general": {
+    "split": "train",
+    "positive_factor": 1.5,
+    "positive_ratio": 2
+  },
+  "kl_params": {
+    "kl_weight": 1.5,
+    "ce_weight": 1.0,
+    "temperature": 2.0,
+    "use_entropy_fallback": true,
+    "ref_model_device": "cpu"
+  },
+  "training_args": {
+    "per_device_batch_size": 1,
+    "gradient_accumulation_steps": 8,
+    "learning_rate": 3e-05,
+    "num_epochs": 2
+  },
+  "model_params": {
+    "model_path": "models/II-Medical-8B",
+    "torch_dtype": "bfloat16",
+    "apply_lora": true,
+    "lora_r": 16,
+    "lora_alpha": 64,
+    "train_last_k": false,
+    "k": 2
+  },
+  "data_params": {
+    "data_dir": "data/medqa_processed"
+  },
+  "output_params": {
+    "output_dir": "runs/medqa_sbu"
+  }
+}

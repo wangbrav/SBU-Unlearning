@@ -1,0 +1,4 @@
+Fast-MIA
+Copyright (c) 2025 Nikkei Inc.
+
+This directory includes the precomputed evaluation path and its ROC metrics.
